@@ -1,0 +1,132 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.navigation{
+    background-color: brown;
+    display: flex;
+    height: 70px;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+    padding: 20px;
+    position: sticky;
+    margin-bottom: 0%;
+}
+
+.logo{
+    color: bisque;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+}
+
+.menutop{
+    background-color: none;
+    color: none;
+    padding: nonje;
+    border: none;
+    display: none;
+}
+.nav-links{
+    justify-content: space-between;
+    display: flex;
+    gap: 30px;
+}
+.nav-links a{
+    color: bisque;
+    text-decoration: none;
+}
+.btn{
+    background-color: bisque;
+    padding: 10px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    text-decoration: none;
+    color: brown;
+    display: flex;
+    transition: background-color 0.3s ease color 0.3s ease;
+}
+.btn a{
+    color: brown;
+    font-weight: 600;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.btn:hover{
+    background-color: chocolate;
+    color: bisque;
+    padding: 10px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    text-decoration: none;
+}
+.btn a:hover{
+    color: bisque;
+}
+.btn-sec{
+    display: flex;
+    justify-content: space-between;
+    gap: 7px;
+}
+
+.hero-sec{
+    background-color: bisque;
+    min-height: 50px;
+    
+
+}
+.hero-container{
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    align-items: center;
+    padding: 10px 20px;
+}
+.text-sec h2{
+    font-family: sans-serif;
+    font-weight: bold;
+}
+    
+.text-sec p{
+   font-size: 15px;
+}
+.hero-image{
+    height: auto;
+    
+
+}
+/* responsiveness for mobile phones */
+@media(max-width:768px){
+   .menutop{
+    display: block;
+    background-color: bisque;
+    color: brown;
+    padding: 8px 10px;
+    border-radius: 10px;
+    position: relative;
+}
+   .menutop:hover{
+    background-color: chocolate;
+    color: bisque;
+    transition: background-color 0.3s ease color 0.3s ease;
+
+   }
+   .nav-links{
+        display: none;
+        position:absolute;
+        top: 100%;
+        left: 0%;
+        width: 100%;
+        background: burlywood;
+        flex-direction: column;
+        padding: 1rem 2rem;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+        gap: 1rem;
+        text-align: center;
+    }
+    .nav-links.active {
+        display:flex;
+        text-align: center;
+    }
+}
